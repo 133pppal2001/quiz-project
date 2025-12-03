@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Us | Quizzie</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-image: url("bg_exam.png");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        color: white;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px 40px;
+        background: rgba(0,0,0,0.65);
+        backdrop-filter: blur(8px);
+    }
+
+    #logo {
+        height: 60px;
+    }
+
+    .nav-links a {
+        margin: 0 15px;
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        transition: 0.3s;
+    }
+    .nav-links a:hover {
+        color: #ffcc00;
+    }
+
+    /* CONTACT CARD */
+    .container {
+        width: 55%;
+        margin: 120px auto;
+        background: rgba(0,0,0,0.55);
+        padding: 45px;
+        border-radius: 16px;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 0 25px rgba(0,0,0,0.40);
+        animation: fadeUp 1s ease-out;
+    }
+
+    @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+        text-align: center;
+        color: #ffcc00;
+        font-size: 36px;
+        margin-bottom: 20px;
+        text-shadow: 0 0 10px rgba(255,255,255,0.3);
+    }
+
+    label {
+        font-size: 16px;
+        margin-top: 15px;
+        display: block;
+        font-weight: 600;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 12px;
+        margin-top: 6px;
+        border-radius: 10px;
+        border: none;
+        font-size: 15px;
+        background: rgba(255,255,255,0.10);
+        color: white;
+        outline: none;
+        transition: 0.25s;
+    }
+
+    input:focus, textarea:focus {
+        box-shadow: 0 0 12px #a855f7;
+        background: rgba(255,255,255,0.18);
+    }
+
+    textarea {
+        height: 140px;
+        resize: none;
+    }
+
+    /* RADIO SECTION */
+    .radio-group {
+        margin-top: 12px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+        background: rgba(255,255,255,0.08);
+        border-radius: 10px;
+        border: 1px solid rgba(255,255,255,0.18);
+    }
+
+    .radio-group label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .radio-group input[type="radio"] {
+        width: 18px;
+        height: 18px;
+        accent-color: #a855f7;
+        cursor: pointer;
+    }
+
+    /* BUTTON */
+    button {
+        width: 100%;
+        background: linear-gradient(135deg, #9333ea, #7e22ce);
+        border: none;
+        padding: 14px;
+        color: white;
+        font-size: 19px;
+        border-radius: 10px;
+        margin-top: 25px;
+        cursor: pointer;
+        font-weight: bold;
+        letter-spacing: 0.5px;
+        transition: 0.3s;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+    }
+
+    button:hover {
+        transform: scale(1.05);
+        background: linear-gradient(135deg, #7e22ce, #6b21a8);
+    }
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <img src="quizze_logo.png" id="logo">
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="take-a-tour.html">Take a Tour</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+</div>
+
+<!-- CONTACT FORM -->
+<div class="container">
+    <h1>Contact Us</h1>
+
+    <label>Your Name *</label>
+    <input type="text" placeholder="Enter your full name" required>
+
+    <label>Your Email *</label>
+    <input type="email" placeholder="Enter your email address" required>
+
+    <label>Quizzie Username (If registered)</label>
+    <input type="text" placeholder="Optional">
+
+    <label>I am...</label>
+    <div class="radio-group">
+        <label><input type="radio" name="iam"> Administrator</label>
+        <label><input type="radio" name="iam"> Assistant</label>
+        <label><input type="radio" name="iam"> Test taker</label>
+        <label><input type="radio" name="iam"> Not a customer</label>
+    </div>
+
+    <label>Subject *</label>
+    <input type="text" placeholder="Enter subject" required>
+
+    <label>Message *</label>
+    <textarea placeholder="Write your message..." required></textarea>
+
+    <button>Send Message</button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Class | NCERT</title>
+
+<style>
+  body {
+    margin:0;
+    font-family:"Poppins",sans-serif;
+    background: radial-gradient(circle at 20% 10%, #6b3abf 0%, #3b1957 35%, #201033 100%);
+    color:#fff;
+    text-align:center;
+  }
+
+  .bloom,.grid-bg,.vignette{position:fixed;inset:0;pointer-events:none;}
+  .bloom{
+    background:radial-gradient(800px 400px at 15% 10%,rgba(166,85,247,0.12),transparent 8%),
+               radial-gradient(900px 500px at 85% 80%,rgba(150,60,230,0.08),transparent 8%);
+    mix-blend-mode:screen;filter:blur(18px);z-index:0;
+  }
+  .grid-bg{
+    background-image:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),
+                      linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);
+    background-size:36px 36px;opacity:0.25;animation:gridmove 14s linear infinite;z-index:1;
+  }
+  @keyframes gridmove{to{transform:translateY(-40px);}}
+  .vignette{
+    background:radial-gradient(900px 500px at 50% 40%,transparent,rgba(0,0,0,0.6));
+    z-index:2;
+  }
+
+  h1{margin-top:80px;font-size:36px;color:#f2e6ff;}
+
+  .class-grid{
+    margin-top:40px;
+    display:flex;flex-wrap:wrap;justify-content:center;gap:30px;
+    z-index:10;position:relative;
+  }
+
+  .class-box{
+    width:180px;padding:20px;border-radius:18px;
+    background:linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0.03));
+    border:1px solid rgba(255,255,255,0.07);
+    box-shadow:0 10px 30px rgba(5,2,10,0.6);
+    cursor:pointer;transition:.25s;font-size:22px;
+  }
+  .class-box:hover{
+    transform:scale(1.07);
+    box-shadow:0 14px 34px rgba(140,70,230,0.55);
+  }
+
+  .back-btn{
+    margin-top:40px;
+    display:inline-block;
+    padding:10px 24px;
+    color:#fff;text-decoration:none;
+    background:rgba(255,255,255,0.12);
+    border-radius:10px;transition:.25s;
+    border:1px solid rgba(255,255,255,0.20);
+  }
+  .back-btn:hover{transform:scale(1.07);}
+</style>
+</head>
+
+<body>
+
+<div class="bloom"></div>
+<div class="grid-bg"></div>
+<div class="vignette"></div>
+
+<h1 id="title"></h1>
+
+<div class="class-grid">
+  <div class="class-box" data-class="6">Class 6</div>
+  <div class="class-box" data-class="7">Class 7</div>
+  <div class="class-box" data-class="8">Class 8</div>
+  <div class="class-box" data-class="9">Class 9</div>
+  <div class="class-box" data-class="10">Class 10</div>
+  <div class="class-box" data-class="11">Class 11</div>
+  <div class="class-box" data-class="12">Class 12</div>
+</div>
+
+<a href="ncert.html" class="back-btn">⬅ Back</a>
+
+<script>
+// get subject name from url
+const subject = new URLSearchParams(window.location.search).get("subject");
+document.getElementById("title").innerText = subject + " — Select Class";
+
+// class click → go to chapters page
+document.querySelectorAll(".class-box").forEach(box=>{
+  box.onclick = ()=>{
+    const classNum = box.getAttribute("data-class");
+    window.location.href = `chapters.html?subject=${encodeURIComponent(subject)}&class=${classNum}`;
+  };
+});
+</script>
+
+</body>
+</html>

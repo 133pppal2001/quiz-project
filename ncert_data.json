@@ -1,0 +1,154 @@
+{
+  "Mathematics": {
+    "6": [
+      { "title": "Knowing Our Numbers", "pdf": "/pdfs/mathematics/class6/ch1.pdf", "quiz": "quiz-mathematics-class6-ch1.html" },
+      { "title": "Whole Numbers", "pdf": "/pdfs/mathematics/class6/ch2.pdf", "quiz": "quiz-mathematics-class6-ch2.html" },
+      { "title": "Playing with Numbers", "pdf": "/pdfs/mathematics/class6/ch3.pdf", "quiz": "quiz-mathematics-class6-ch3.html" },
+      { "title": "Basic Geometrical Ideas", "pdf": "/pdfs/mathematics/class6/ch4.pdf", "quiz": "quiz-mathematics-class6-ch4.html" }
+    ],
+    "7": [
+      { "title": "Integers", "pdf": "/pdfs/mathematics/class7/ch1.pdf", "quiz": "quiz-mathematics-class7-ch1.html" },
+      { "title": "Fractions and Decimals", "pdf": "/pdfs/mathematics/class7/ch2.pdf", "quiz": "quiz-mathematics-class7-ch2.html" },
+      { "title": "Data Handling", "pdf": "/pdfs/mathematics/class7/ch3.pdf", "quiz": "quiz-mathematics-class7-ch3.html" }
+    ],
+    "8": [
+      { "title": "Rational Numbers", "pdf": "/pdfs/mathematics/class8/ch1.pdf", "quiz": "quiz-mathematics-class8-ch1.html" },
+      { "title": "Lines and Angles", "pdf": "/pdfs/mathematics/class8/ch2.pdf", "quiz": "quiz-mathematics-class8-ch2.html" },
+      { "title": "Algebra", "pdf": "/pdfs/mathematics/class8/ch3.pdf", "quiz": "quiz-mathematics-class8-ch3.html" }
+    ],
+    "9": [
+      { "title": "Number Systems", "pdf": "/pdfs/mathematics/class9/ch1.pdf", "quiz": "quiz-mathematics-class9-ch1.html" },
+      { "title": "Polynomials", "pdf": "/pdfs/mathematics/class9/ch2.pdf", "quiz": "quiz-mathematics-class9-ch2.html" },
+      { "title": "Coordinate Geometry", "pdf": "/pdfs/mathematics/class9/ch7.pdf", "quiz": "quiz-mathematics-class9-ch7.html" }
+    ],
+    "10": [
+      { "title": "Real Numbers", "pdf": "/pdfs/mathematics/class10/ch1.pdf", "quiz": "quiz-mathematics-class10-ch1.html" },
+      { "title": "Polynomials", "pdf": "/pdfs/mathematics/class10/ch2.pdf", "quiz": "quiz-mathematics-class10-ch2.html" },
+      { "title": "Coordinate Geometry", "pdf": "/pdfs/mathematics/class10/ch3.pdf", "quiz": "quiz-mathematics-class10-ch3.html" }
+    ],
+    "11": [
+      { "title": "Sets", "pdf": "/pdfs/mathematics/class11/ch1.pdf", "quiz": "quiz-mathematics-class11-ch1.html" },
+      { "title": "Relations and Functions", "pdf": "/pdfs/mathematics/class11/ch2.pdf", "quiz": "quiz-mathematics-class11-ch2.html" },
+      { "title": "Trigonometric Functions", "pdf": "/pdfs/mathematics/class11/ch4.pdf", "quiz": "quiz-mathematics-class11-ch4.html" },
+      { "title": "Limits and Derivatives", "pdf": "/pdfs/mathematics/class11/ch6.pdf", "quiz": "quiz-mathematics-class11-ch6.html" }
+    ],
+    "12": [
+      { "title": "Relations and Functions", "pdf": "/pdfs/mathematics/class12/ch1.pdf", "quiz": "quiz-mathematics-class12-ch1.html" },
+      { "title": "Inverse Trigonometric Functions", "pdf": "/pdfs/mathematics/class12/ch2.pdf", "quiz": "quiz-mathematics-class12-ch2.html" },
+      { "title": "Continuity and Differentiability", "pdf": "/pdfs/mathematics/class12/ch5.pdf", "quiz": "quiz-mathematics-class12-ch5.html" },
+      { "title": "Integrals", "pdf": "/pdfs/mathematics/class12/ch7.pdf", "quiz": "quiz-mathematics-class12-ch7.html" }
+    ]
+  },
+
+  "Physics": {
+    "11": [
+      { "title": "Physical World", "pdf": "/pdfs/physics/class11/ch1-physical-world.pdf", "quiz": "quiz-physics-class11-ch1.html" },
+      { "title": "Units and Measurements", "pdf": "/pdfs/physics/class11/ch2-units-measurements.pdf", "quiz": "quiz-physics-class11-ch2.html" },
+      { "title": "Motion in a Straight Line", "pdf": "/pdfs/physics/class11/ch3-motion-straight.pdf", "quiz": "quiz-physics-class11-ch3.html" },
+      { "title": "Motion in a Plane", "pdf": "/pdfs/physics/class11/ch4-motion-plane.pdf", "quiz": "quiz-physics-class11-ch4.html" },
+      { "title": "Laws of Motion", "pdf": "/pdfs/physics/class11/ch5-laws-motion.pdf", "quiz": "quiz-physics-class11-ch5.html" }
+    ],
+    "12": [
+      { "title": "Electric Charges and Fields", "pdf": "/pdfs/physics/class12/ch1-electric-charges.pdf", "quiz": "quiz-physics-class12-ch1.html" },
+      { "title": "Electrostatic Potential and Capacitance", "pdf": "/pdfs/physics/class12/ch2-potential.pdf", "quiz": "quiz-physics-class12-ch2.html" },
+      { "title": "Current Electricity", "pdf": "/pdfs/physics/class12/ch3-current-electricity.pdf", "quiz": "quiz-physics-class12-ch3.html" },
+      { "title": "Magnetism and Matter", "pdf": "/pdfs/physics/class12/ch4-magnetism.pdf", "quiz": "quiz-physics-class12-ch4.html" }
+    ]
+  },
+
+  "Chemistry": {
+    "11": [
+      { "title": "Some Basic Concepts of Chemistry", "pdf": "/pdfs/chemistry/class11/ch1.pdf", "quiz": "quiz-chemistry-class11-ch1.html" },
+      { "title": "Structure of Atom", "pdf": "/pdfs/chemistry/class11/ch2.pdf", "quiz": "quiz-chemistry-class11-ch2.html" },
+      { "title": "Classification of Elements and Periodicity in Properties", "pdf": "/pdfs/chemistry/class11/ch3.pdf", "quiz": "quiz-chemistry-class11-ch3.html" }
+    ],
+    "12": [
+      { "title": "Solid State", "pdf": "/pdfs/chemistry/class12/ch1.pdf", "quiz": "quiz-chemistry-class12-ch1.html" },
+      { "title": "Solutions", "pdf": "/pdfs/chemistry/class12/ch2.pdf", "quiz": "quiz-chemistry-class12-ch2.html" }
+    ]
+  },
+
+  "Biology": {
+    "11": [
+      { "title": "The Living World", "pdf": "/pdfs/biology/class11/ch1.pdf", "quiz": "quiz-biology-class11-ch1.html" },
+      { "title": "Biological Classification", "pdf": "/pdfs/biology/class11/ch2.pdf", "quiz": "quiz-biology-class11-ch2.html" }
+    ],
+    "12": [
+      { "title": "Reproduction", "pdf": "/pdfs/biology/class12/ch1.pdf", "quiz": "quiz-biology-class12-ch1.html" },
+      { "title": "Genetics and Evolution", "pdf": "/pdfs/biology/class12/ch2.pdf", "quiz": "quiz-biology-class12-ch2.html" }
+    ]
+  },
+
+  "History": {
+    "6": [ { "title": "What, Where, How and When?", "pdf": "/pdfs/history/class6/ch1.pdf", "quiz": "#" } ],
+    "7": [ { "title": "New Kings and Kingdoms", "pdf": "/pdfs/history/class7/ch1.pdf", "quiz": "#" } ],
+    "8": [ { "title": "How, When and Where", "pdf": "/pdfs/history/class8/ch1.pdf", "quiz": "#" } ],
+    "9": [ { "title": "The French Revolution", "pdf": "/pdfs/history/class9/ch1.pdf", "quiz": "#" } ],
+    "10": [ { "title": "The Rise of Nationalism in Europe", "pdf": "/pdfs/history/class10/ch1.pdf", "quiz": "#" } ],
+    "11": [ { "title": "The French Revolution and Others", "pdf": "/pdfs/history/class11/ch1.pdf", "quiz": "#" } ],
+    "12": [ { "title": "Colonialism and the Countryside", "pdf": "/pdfs/history/class12/ch1.pdf", "quiz": "#" } ]
+  },
+
+  "Geography": {
+    "6": [ { "title": "The Earth in the Solar System", "pdf": "/pdfs/geography/class6/ch1.pdf", "quiz": "#" } ],
+    "7": [ { "title": "Our Changing Earth", "pdf": "/pdfs/geography/class7/ch1.pdf", "quiz": "#" } ],
+    "8": [ { "title": "Resources and Development", "pdf": "/pdfs/geography/class8/ch1.pdf", "quiz": "#" } ],
+    "9": [ { "title": "India — Physical Environment", "pdf": "/pdfs/geography/class9/ch1.pdf", "quiz": "#" } ],
+    "10": [ { "title": "Resources and Development", "pdf": "/pdfs/geography/class10/ch1.pdf", "quiz": "#" } ],
+    "11": [ { "title": "Fundamentals of Physical Geography", "pdf": "/pdfs/geography/class11/ch1.pdf", "quiz": "#" } ],
+    "12": [ { "title": "Human Geography", "pdf": "/pdfs/geography/class12/ch1.pdf", "quiz": "#" } ]
+  },
+
+  "Political Science": {
+    "6": [ { "title": "Understanding Diversity", "pdf": "/pdfs/political-science/class6/ch1.pdf", "quiz": "#" } ],
+    "7": [ { "title": "Why Do We Need a Parliament?", "pdf": "/pdfs/political-science/class7/ch1.pdf", "quiz": "#" } ],
+    "8": [ { "title": "Challenges to Democracy", "pdf": "/pdfs/political-science/class8/ch1.pdf", "quiz": "#" } ],
+    "9": [ { "title": "Constitutional Design", "pdf": "/pdfs/political-science/class9/ch1.pdf", "quiz": "#" } ],
+    "10": [ { "title": "Democratic Rights", "pdf": "/pdfs/political-science/class10/ch1.pdf", "quiz": "#" } ],
+    "11": [ { "title": "Indian Constitutional Framework", "pdf": "/pdfs/political-science/class11/ch1.pdf", "quiz": "#" } ],
+    "12": [ { "title": "Globalisation and Politics", "pdf": "/pdfs/political-science/class12/ch1.pdf", "quiz": "#" } ]
+  },
+
+  "English": {
+    "6": [ { "title": "Who Did Patrick's Homework?", "pdf": "/pdfs/english/class6/ch1.pdf", "quiz": "#" } ],
+    "7": [ { "title": "A Letter to God", "pdf": "/pdfs/english/class7/ch1.pdf", "quiz": "#" } ],
+    "8": [ { "title": "The Best Christmas Present", "pdf": "/pdfs/english/class8/ch1.pdf", "quiz": "#" } ],
+    "9": [ { "title": "The Lost Child", "pdf": "/pdfs/english/class9/ch1.pdf", "quiz": "#" } ],
+    "10": [ { "title": "A Letter to God", "pdf": "/pdfs/english/class10/ch1.pdf", "quiz": "#" } ],
+    "11": [ { "title": "The Portrait of a Lady", "pdf": "/pdfs/english/class11/ch1.pdf", "quiz": "#" } ],
+    "12": [ { "title": "The Last Lesson", "pdf": "/pdfs/english/class12/ch1.pdf", "quiz": "#" } ]
+  },
+
+  "Hindi": {
+    "6": [ { "title": "कई जीवन के पाठ", "pdf": "/pdfs/hindi/class6/ch1.pdf", "quiz": "#" } ],
+    "7": [ { "title": "जीवन की कहानियाँ", "pdf": "/pdfs/hindi/class7/ch1.pdf", "quiz": "#" } ],
+    "8": [ { "title": "कविता और निबंध", "pdf": "/pdfs/hindi/class8/ch1.pdf", "quiz": "#" } ],
+    "9": [ { "title": "कक्षा 9 - पाठ 1", "pdf": "/pdfs/hindi/class9/ch1.pdf", "quiz": "#" } ],
+    "10": [ { "title": "कक्षा 10 - पाठ 1", "pdf": "/pdfs/hindi/class10/ch1.pdf", "quiz": "#" } ],
+    "11": [ { "title": "हिन्दी कक्षा 11 - यूनिट 1", "pdf": "/pdfs/hindi/class11/ch1.pdf", "quiz": "#" } ],
+    "12": [ { "title": "हिन्दी कक्षा 12 - यूनिट 1", "pdf": "/pdfs/hindi/class12/ch1.pdf", "quiz": "#" } ]
+  },
+
+  "Computer Science": {
+    "9": [ { "title": "Computer Fundamentals", "pdf": "/pdfs/cs/class9/ch1.pdf", "quiz": "#" } ],
+    "10": [ { "title": "Programming Basics", "pdf": "/pdfs/cs/class10/ch1.pdf", "quiz": "#" } ],
+    "11": [ { "title": "Computer Fundamentals", "pdf": "/pdfs/cs/class11/ch1.pdf", "quiz": "#" } ],
+    "12": [ { "title": "Data Structures", "pdf": "/pdfs/cs/class12/ch1.pdf", "quiz": "#" } ]
+  },
+
+  "Accountancy": {
+    "11": [ { "title": "Introduction to Accounting", "pdf": "/pdfs/accountancy/class11/ch1.pdf", "quiz": "#" } ],
+    "12": [ { "title": "Accounting for Partnership", "pdf": "/pdfs/accountancy/class12/ch1.pdf", "quiz": "#" } ]
+  },
+
+  "Business Studies": {
+    "11": [ { "title": "Evolution of Business", "pdf": "/pdfs/business-studies/class11/ch1.pdf", "quiz": "#" } ],
+    "12": [ { "title": "Marketing Management", "pdf": "/pdfs/business-studies/class12/ch1.pdf", "quiz": "#" } ]
+  },
+
+  "Entrepreneurship": { "11": [ { "title": "Entrepreneurship — Basics", "pdf": "/pdfs/entrepreneurship/class11/ch1.pdf", "quiz": "#" } ], "12": [] },
+  "Home Science": { "11": [], "12": [] },
+  "Legal Studies": { "11": [], "12": [] },
+  "Fine Arts": { "6": [], "7": [], "8": [], "9": [], "10": [], "11": [], "12": [] },
+  "Physical Education": { "6": [], "7": [], "8": [], "9": [], "10": [], "11": [], "12": [] }
+}

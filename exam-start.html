@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Start Exam</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Poppins, sans-serif;
+        background: linear-gradient(135deg, #3B1665, #6A2CA0);
+        color: white;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .container {
+        background: rgba(255,255,255,0.15);
+        padding: 30px;
+        border-radius: 20px;
+        backdrop-filter: blur(12px);
+        max-width: 600px;
+        width: 90%;
+        border: 1px solid rgba(255,255,255,0.3);
+        animation: zoomIn 0.6s ease;
+    }
+
+    @keyframes zoomIn {
+        from { transform: scale(0.6); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+    }
+
+    h1 {
+        margin-bottom: 15px;
+        font-size: 32px;
+    }
+
+    .subject-name {
+        font-size: 22px;
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+
+    .btn {
+        background: #ffffff;
+        color: #3B1665;
+        padding: 12px 30px;
+        font-size: 18px;
+        border-radius: 10px;
+        border: none;
+        cursor: pointer;
+        margin-top: 15px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: scale(1.07);
+        background: #e7d6ff;
+    }
+
+    /* Terms popup */
+    .popup-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.7);
+        display: none;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .popup-box {
+        background: white;
+        color: black;
+        width: 85%;
+        max-width: 500px;
+        padding: 25px;
+        border-radius: 12px;
+        text-align: left;
+        animation: fadeIn 0.4s;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(-30px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    .checkbox-area {
+        margin-top: 15px;
+        font-size: 16px;
+    }
+</style>
+
+<script>
+let subjectName = "";
+
+window.onload = function() {
+    const urlParams = new URLSearchParams(window.location.search);
+    subjectName = urlParams.get("subject") || "Selected Subject";
+
+    document.getElementById("subjectTitle").innerText = subjectName;
+};
+
+function showTerms() {
+    document.getElementById("popup").style.display = "flex";
+}
+
+function startExam() {
+    const agree = document.getElementById("agreeCheck").checked;
+
+    if (!agree) {
+        alert("Please agree to Terms & Conditions before starting.");
+        return;
+    }
+
+    window.location.href = "quiz.html?subject=" + encodeURIComponent(subjectName);
+}
+</script>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>Are you ready?</h1>
+    <div class="subject-name" id="subjectTitle"></div>
+
+    <button class="btn" onclick="showTerms()">Continue</button>
+</div>
+
+
+<!-- Popup -->
+<div id="popup" class="popup-overlay">
+    <div class="popup-box">
+        <h2>📜 Terms & Conditions</h2>
+        <p>✔ Do not refresh the exam once started.<br>
+           ✔ Timer will start immediately after launch.<br>
+           ✔ Each question has 4 options.<br>
+           ✔ Your progress will not be saved if you exit early.</p>
+
+        <div class="checkbox-area">
+            <input type="checkbox" id="agreeCheck"> I agree to the Terms & Conditions
+        </div>
+
+        <button class="btn" onclick="startExam()" style="margin-top: 22px;">Start Exam</button>
+    </div>
+</div>
+
+</body>
+</html>

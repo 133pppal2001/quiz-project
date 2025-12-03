@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Quiz</title>
+<style>
+    body {
+        font-family: Poppins, sans-serif;
+        background: #f5f5f5;
+        padding: 30px;
+    }
+    .quiz-box {
+        background: white;
+        width: 600px;
+        margin: auto;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .question {
+        font-size: 20px;
+        margin-bottom: 15px;
+        font-weight: bold;
+    }
+    .option {
+        margin: 8px 0;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .option:hover {
+        background: #f0f0f0;
+    }
+    .selected {
+        background: #d5c9ff !important;
+        border-color: #6b42ff;
+    }
+    .top-bar {
+        display: flex;
+        justify-content: space-between;
+        font-size: 18px;
+        margin-bottom: 20px;
+        color: #cc0000;
+    }
+    button {
+        padding: 10px 20px;
+        margin: 10px;
+        font-size: 16px;
+        border: none;
+        cursor: pointer;
+        background: #6b42ff;
+        color: white;
+        border-radius: 5px;
+    }
+</style>
+</head>
+
+<body>
+<div class="quiz-box">
+    <div class="top-bar">
+        <div id="timer">Time Left: 10:00</div>
+        <div id="qcount"></div>
+    </div>
+
+    <div id="questionArea">
+        Loading questions…
+    </div>
+
+    <div style="text-align:center; margin-top:20px;">
+        <button onclick="prevQuestion()">Previous</button>
+        <button onclick="nextQuestion()">Next</button>
+    </div>
+</div>
+
+<script>
+let questions = [];
+let index = 0;
+let userAnswers = {};
+let totalTime = 600; // 10 minutes
+
+const subject = new URLSearchParams(window.location.search).get("subject");
+
+window.onload = function() {
+    fetchQuestions();
+    startTimer();
+};
+
+// ============ TIMER =============
+function startTimer() {
+    let timer = setInterval(() => {
+        totalTime--;
+        let minutes = Math.floor(totalTime/60).toString().padStart(2,"0");
+        let seconds = (totalTime%60).toString().padStart(2,"0");
+        document.getElementById("timer").innerText = `Time Left: ${minutes}:${seconds}`;
+
+        if (totalTime <= 0) {
+            clearInterval(timer);
+            finishQuiz();
+        }
+    },1000);
+}
+
+// ============ FETCH QUESTIONS FROM BACKEND =============
+function fetchQuestions() {
+    fetch(`fetch_questions.php?subject=${subject}`)
+        .then(res => res.json())
+        .then(data => {
+            if(data.length === 0){
+                document.getElementById("questionArea").innerHTML = 
+                    "<h3>No questions found for this subject.</h3>";
+                return;
+            }
+            questions = data;
+            loadQuestion();
+        });
+}
+
+// ============ LOAD A QUESTION =============
+function loadQuestion() {
+    let q = questions[index];
+    document.getElementById("qcount").innerHTML = `Question ${index+1} / ${questions.length}`;
+
+    let html = `
+        <div class="question">${q.question}</div>
+
+        <div class="option ${isSelected('A')}" onclick="selectOption('A')">${q.option_a}</div>
+        <div class="option ${isSelected('B')}" onclick="selectOption('B')">${q.option_b}</div>
+        <div class="option ${isSelected('C')}" onclick="selectOption('C')">${q.option_c}</div>
+        <div class="option ${isSelected('D')}" onclick="selectOption('D')">${q.option_d}</div>
+    `;
+
+    document.getElementById("questionArea").innerHTML = html;
+}
+
+function isSelected(opt) {
+    return userAnswers[index] === opt ? "selected" : "";
+}
+
+// ============ USER SELECTS OPTION =============
+function selectOption(opt) {
+    userAnswers[index] = opt;
+    loadQuestion();
+}
+
+// ============ NEXT =============
+function nextQuestion() {
+    if(index < questions.length - 1) {
+        index++;
+        loadQuestion();
+    } else {
+        finishQuiz();
+    }
+}
+
+// ============ PREVIOUS =============
+function prevQuestion() {
+    if(index > 0) {
+        index--;
+        loadQuestion();
+    }
+}
+
+// ============ FINISH QUIZ =============
+function finishQuiz() {
+    let score = 0;
+    questions.forEach((q,i)=>{
+        if(userAnswers[i] === q.correct_option) score++;
+    });
+
+    document.body.innerHTML = `
+        <div class="quiz-box" style="text-align:center;">
+            <h2>Quiz Completed!</h2>
+            <h3>Your Score: ${score} / ${questions.length}</h3>
+        </div>
+    `;
+
+    // send score to server
+    fetch("save_score.php", {
+        method: "POST",
+        body: JSON.stringify({
+            subject: subject,
+            score: score
+        })
+    });
+}
+
+</script>
+
+</body>
+</html>

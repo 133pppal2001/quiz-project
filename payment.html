@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Payment | Quizzie</title>
+
+<style>
+    body {
+        margin: 0;
+        background: linear-gradient(135deg, #4c1d95, #6d28d9);
+        font-family: Arial, sans-serif;
+        color: white;
+        text-align: center;
+    }
+
+    .box {
+        width: 380px;
+        margin: 70px auto;
+        background: rgba(255,255,255,0.12);
+        padding: 30px;
+        border-radius: 16px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        backdrop-filter: blur(8px);
+    }
+
+    h2 {
+        margin-bottom: 10px;
+        font-size: 30px;
+    }
+
+    .option {
+        background: rgba(255,255,255,0.1);
+        padding: 14px;
+        border-radius: 12px;
+        margin: 12px 0;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .option:hover {
+        background: rgba(255,255,255,0.2);
+        transform: scale(1.03);
+    }
+
+</style>
+
+<script>
+    // Read plan from URL (monthly/yearly)
+    window.onload = () => {
+        const params = new URLSearchParams(window.location.search);
+        const plan = params.get("plan");
+
+        if(plan === "monthly"){
+            document.getElementById("planText").innerText = "Monthly Plan – $10";
+        }
+        else if(plan === "yearly"){
+            document.getElementById("planText").innerText = "Yearly Plan – $99";
+        }
+    };
+</script>
+
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Complete Your Payment</h2>
+    <p id="planText" style="margin-bottom:20px; font-size:18px;"></p>
+
+    <div class="option">💳 Credit Card</div>
+    <div class="option">💳 Debit Card</div>
+    <div class="option">🏦 Net Banking</div>
+    <div class="option">📱 UPI / Google Pay / PhonePe</div>
+</div>
+
+</body>
+</html>

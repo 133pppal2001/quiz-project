@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Signup | Quizzie</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background-image: url("bg_exam.png");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        color: white;
+    }
+
+    .back-btn {
+        position: fixed;
+        top: 90px;
+        left: 25px;
+        width: 48px;
+        height: 48px;
+        background: rgba(255,255,255,0.08);
+        border: 2px solid rgba(160,80,255,0.7);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 22px;
+        color: #e9d4ff;
+        cursor: pointer;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 0 14px rgba(160,80,255,0.35);
+        z-index: 9999;
+        transition: .25s ease;
+    }
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px 40px;
+        background: rgba(0,0,0,0.55);
+        backdrop-filter: blur(10px);
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 50;
+    }
+    #logo { height: 60px; }
+    .nav-links a { color: #e8d9ff; text-decoration: none; }
+
+    .signup-container {
+        width: 420px;
+        margin: 140px auto;
+        background: rgba(0,0,0,0.55);
+        padding: 35px;
+        border-radius: 15px;
+        backdrop-filter: blur(12px);
+        box-shadow: 0 0 25px rgba(160, 55, 255, 0.25);
+    }
+
+    input[type="text"], input[type="email"], input[type="password"] {
+        width:100%;
+        padding: 12px;
+        margin: 10px 0 16px 0;
+        border-radius: 10px;
+        border: 1px solid rgba(255,255,255,0.18);
+        background: rgba(255,255,255,0.06);
+        color: #fff;
+        font-size: 15px;
+        outline: none;
+    }
+
+    .register-btn {
+        width:100%;
+        padding: 12px;
+        margin-top: 8px;
+        border-radius: 12px;
+        border: none;
+        cursor: pointer;
+        font-size: 18px;
+        color: #fff;
+        background: linear-gradient(135deg, #9333ea, #7e22ce);
+    }
+</style>
+
+</head>
+<body>
+
+<div class="back-btn" onclick="history.back()">⬅</div>
+
+<div class="navbar">
+    <img src="quizze_logo.png" id="logo" alt="Quizzie Logo">
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="take-a-tour.html">Take a Tour</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+</div>
+
+<div class="signup-container">
+    <h2>Create Account</h2>
+
+    <!-- Correct + working form -->
+    <form action="signup.php" method="POST" onsubmit="return validateForm()">
+
+        <input type="text" name="fullname" placeholder="Full Name" required>
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="text" name="mobile" placeholder="Mobile Number" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+
+        <input type="password" name="password" id="pass" placeholder="Password" required>
+        <input type="password" id="cpass" placeholder="Confirm Password" required>
+
+        <label>
+            <input type="checkbox" id="terms"> I agree with Quizzie Terms & Privacy Policy
+        </label>
+
+        <button type="submit" class="register-btn">Register</button>
+
+    </form>
+
+    <p class="login-link">Already have an account? <a href="login.html">Login</a></p>
+</div>
+
+<script>
+function validateForm() {
+    const pass = document.getElementById("pass").value;
+    const cpass = document.getElementById("cpass").value;
+    const terms = document.getElementById("terms").checked;
+
+    if (pass !== cpass) {
+        alert("Passwords do not match!");
+        return false;
+    }
+    if (!terms) {
+        alert("Please accept the Terms & Privacy Policy!");
+        return false;
+    }
+    return true;
+}
+</script>
+
+</body>
+</html>

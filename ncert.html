@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>NCERT Subjects | Quizzie</title>
+
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin:0;
+    font-family: "Poppins", sans-serif;
+    background: radial-gradient(circle at 20% 10%, #6b3abf 0%, #3b1957 35%, #201033 100%);
+    color:#fff;
+    overflow-x:hidden;
+  }
+
+  .bloom, .grid-bg, .vignette {
+    position:fixed; inset:0; pointer-events:none;
+  }
+  .bloom {
+    z-index:0;
+    background:
+      radial-gradient(800px 400px at 15% 10%, rgba(166,85,247,0.12), transparent 8%),
+      radial-gradient(900px 500px at 85% 80%, rgba(150,60,230,0.08), transparent 8%);
+    mix-blend-mode: screen;
+    filter: blur(18px);
+  }
+  .grid-bg {
+    z-index:1; opacity:0.25;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 36px 36px;
+    animation:gridMove 14s linear infinite;
+  }
+  @keyframes gridMove { to { transform:translateY(-40px); } }
+  .vignette {
+    z-index:2;
+    background: radial-gradient(900px 500px at 50% 40%, transparent, rgba(0,0,0,0.6));
+  }
+
+  .wrap {
+    position:relative;
+    z-index:10;
+    padding:80px 0;
+    text-align:center;
+  }
+
+  h1 {
+    font-size:38px;
+    margin-bottom:40px;
+    color:#f2e6ff;
+  }
+
+  .subjects-grid {
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:center;
+    max-width:1100px;
+    margin:auto;
+  }
+
+  .subject-box {
+    width:260px;
+    padding:28px 10px;
+    border-radius:18px;
+    background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+    border:1px solid rgba(255,255,255,0.07);
+    box-shadow:0 10px 30px rgba(5,2,10,0.6);
+    cursor:pointer;
+    transition:transform .25s, box-shadow .25s;
+  }
+
+  .subject-box:hover {
+    transform:scale(1.07);
+    box-shadow:0 14px 34px rgba(140,70,230,0.55);
+  }
+
+  .subject-title {
+    font-size:22px;
+    margin-bottom:8px;
+  }
+
+  .back-btn {
+    margin-top:30px;
+    display:inline-block;
+    padding:10px 24px;
+    background:rgba(255,255,255,0.08);
+    border-radius:10px;
+    text-decoration:none;
+    color:#fff;
+    border:1px solid rgba(255,255,255,0.20);
+    transition:.25s;
+  }
+  .back-btn:hover { transform:scale(1.07); }
+</style>
+</head>
+
+<body>
+
+<div class="bloom"></div>
+<div class="grid-bg"></div>
+<div class="vignette"></div>
+
+<div class="wrap">
+  <h1>NCERT Subjects</h1>
+
+  <div class="subjects-grid">
+
+    <!-- Academic & Science -->
+    <div class="subject-box" data-sub="Physics"><div class="subject-title">Physics</div></div>
+    <div class="subject-box" data-sub="Chemistry"><div class="subject-title">Chemistry</div></div>
+    <div class="subject-box" data-sub="Biology"><div class="subject-title">Biology</div></div>
+    <div class="subject-box" data-sub="Mathematics"><div class="subject-title">Mathematics</div></div>
+    <div class="subject-box" data-sub="Computer Science"><div class="subject-title">Computer Science</div></div>
+
+    <!-- Humanities -->
+    <div class="subject-box" data-sub="History"><div class="subject-title">History</div></div>
+    <div class="subject-box" data-sub="Geography"><div class="subject-title">Geography</div></div>
+    <div class="subject-box" data-sub="Political Science"><div class="subject-title">Political Science</div></div>
+    <div class="subject-box" data-sub="Sociology"><div class="subject-title">Sociology</div></div>
+    <div class="subject-box" data-sub="Psychology"><div class="subject-title">Psychology</div></div>
+    <div class="subject-box" data-sub="Economics"><div class="subject-title">Economics</div></div>
+
+    <!-- Languages -->
+    <div class="subject-box" data-sub="English"><div class="subject-title">English</div></div>
+    <div class="subject-box" data-sub="Hindi"><div class="subject-title">Hindi</div></div>
+
+    <!-- Vocational -->
+    <div class="subject-box" data-sub="Accountancy"><div class="subject-title">Accountancy</div></div>
+    <div class="subject-box" data-sub="Business Studies"><div class="subject-title">Business Studies</div></div>
+    <div class="subject-box" data-sub="Entrepreneurship"><div class="subject-title">Entrepreneurship</div></div>
+    <div class="subject-box" data-sub="Home Science"><div class="subject-title">Home Science</div></div>
+    <div class="subject-box" data-sub="Legal Studies"><div class="subject-title">Legal Studies</div></div>
+    <div class="subject-box" data-sub="Fine Arts"><div class="subject-title">Fine Arts</div></div>
+    <div class="subject-box" data-sub="Physical Education"><div class="subject-title">Physical Education</div></div>
+
+  </div>
+
+  <a href="index.html" class="back-btn">⬅ Back</a>
+
+</div>
+
+<script>
+  // When a subject is clicked → go to class-select page
+  document.querySelectorAll(".subject-box").forEach(box => {
+    box.addEventListener("click", () => {
+      const subject = box.getAttribute("data-sub");
+      window.location.href = "class-select.html?subject=" + encodeURIComponent(subject);
+    });
+  });
+</script>
+
+</body>
+</html>

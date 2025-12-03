@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Dashboard</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #3B1665, #6A2CA0);
+        font-family: Poppins, sans-serif;
+        color: white;
+        min-height: 100vh;
+        overflow-x: hidden;
+        padding: 40px;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 25px;
+        font-size: 40px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 25px;
+        background: rgba(255, 255, 255, 0.12);
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+    }
+
+    .info {
+        font-size: 18px;
+        margin-bottom: 25px;
+        line-height: 1.6;
+    }
+
+    .start-btn {
+        display: block;
+        width: 220px;
+        margin: 20px auto 0;
+        text-align: center;
+        padding: 18px;
+        font-size: 20px;
+        font-weight: bold;
+        background: #ffffff33;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: 0.3s;
+        border: 1px solid #ffffff55;
+    }
+
+    .start-btn:hover {
+        background: white;
+        color: #3B1665;
+        transform: scale(1.05);
+    }
+</style>
+
+</head>
+<body>
+
+<h1 id="examTitle">Quiz Dashboard</h1>
+
+<div class="container">
+    <div class="info">
+        <p><strong>Selected Exam:</strong> <span id="examName">Loading...</span></p>
+        <p>Prepare with high-quality questions designed for your exam. You will see:</p>
+        <ul>
+            <li>MCQs with 4 options</li>
+            <li>Instant answer checking</li>
+            <li>Score calculation</li>
+            <li>Timer-based quizzes (optional)</li>
+        </ul>
+    </div>
+
+    <div class="start-btn" onclick="startQuiz()">Start Quiz</div>
+</div>
+
+<script>
+    // Read exam name from URL
+    const params = new URLSearchParams(window.location.search);
+    const exam = params.get("exam");
+
+    if (exam) {
+        document.getElementById("examName").innerText = exam;
+        document.getElementById("examTitle").innerText = exam + " - Quiz Dashboard";
+    }
+
+    function startQuiz() {
+        window.location.href = "quiz.html?exam=" + exam;
+    }
+</script>
+
+</body>
+</html>

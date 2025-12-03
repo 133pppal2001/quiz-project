@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pricing | Quizzie</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #3b0764, #5b21b6);
+        color: white;
+        text-align: center;
+    }
+
+    .container {
+        padding: 50px 20px;
+        margin-top: 40px;
+    }
+
+    h1 {
+        font-size: 42px;
+        margin-bottom: 10px;
+    }
+
+    p.subtitle {
+        font-size: 18px;
+        opacity: 0.9;
+        margin-bottom: 40px;
+    }
+
+    .pricing-grid {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 25px;
+        width: 260px;
+        border-radius: 16px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.06);
+        background: rgba(255, 255, 255, 0.18);
+    }
+
+    .price {
+        font-size: 34px;
+        margin: 15px 0;
+        font-weight: bold;
+    }
+
+    .card button {
+        margin-top: 20px;
+        padding: 12px 24px;
+        background: linear-gradient(135deg, #9333ea, #7e22ce);
+        border: none;
+        color: white;
+        font-size: 17px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .card button:hover {
+        transform: scale(1.08);
+        background: linear-gradient(135deg, #7e22ce, #6b21a8);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Web-based Testing and Assessment</h1>
+    <p class="subtitle">Affordable, Transparent, Flexible.</p>
+
+    <div class="pricing-grid">
+
+        <div class="card">
+            <h2>Monthly Plan</h2>
+            <div class="price">$10 / month</div>
+            <button onclick="window.location.href='payment.html?plan=monthly'">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Yearly Plan</h2>
+            <div class="price">$99 / year</div>
+            <button onclick="window.location.href='payment.html?plan=yearly'">Buy Now</button>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About | Quizzie</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", Arial, sans-serif;
+        background-image: url("bg_exam.png");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        color: white;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        background: rgba(0, 0, 0, 0.55);
+        backdrop-filter: blur(8px);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+    }
+
+    #logo {
+        height: 60px;
+    }
+
+    .nav-links a {
+        margin: 0 15px;
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        padding: 5px 12px;
+        border-radius: 6px;
+        transition: 0.3s ease;
+    }
+
+    .nav-links a:hover {
+        background: #ffcc00;
+        color: black;
+    }
+
+    /* MAIN CONTAINER */
+    .about-wrapper {
+        margin-top: 130px;
+        width: 88%;
+        max-width: 1200px;
+        padding: 40px;
+        border-radius: 18px;
+        background: rgba(0, 0, 0, 0.55);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 0 25px rgba(0,0,0,0.5);
+        margin-left: auto;
+        margin-right: auto;
+        display: flex;
+        gap: 40px;
+        align-items: center;
+        animation: fadeIn 1s ease-out;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    .about-image img {
+        width: 420px;
+        height: auto;
+        border-radius: 18px;
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+    }
+
+    .about-text h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+        color: #ffcc00;
+    }
+
+    .highlight {
+        color: #ffcc00;
+        font-weight: bold;
+    }
+
+    .about-text p {
+        font-size: 19px;
+        line-height: 1.7;
+        margin-bottom: 14px;
+    }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <img src="quizze_logo.png" id="logo">
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="take-a-tour.html">Take a Tour</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact us</a>
+    </div>
+</div>
+
+<!-- ABOUT SECTION -->
+<div class="about-wrapper">
+    
+    <!-- ABOUT IMAGE -->
+    <div class="about-image">
+        <img src="quiz_about.jpg" alt="Quizzie About Image">
+    </div>
+
+    <!-- ABOUT TEXT -->
+    <div class="about-text">
+        <h1>About <span class="highlight">Quizzie</span></h1>
+        
+        <p><strong>Quizzie</strong> is a modern, secure, and powerful online exam platform built to simplify test creation and evaluation.</p>
+
+        <p>We help teachers, institutes, and companies conduct smooth and professional assessments with ease.</p>
+
+        <p>Using tools like question banks, automated scoring, analytics, and secure test modes, Quizzie provides the perfect digital exam environment.</p>
+
+        <p>Our mission is to deliver a <span class="highlight">smart, fast, and reliable</span> online testing experience for learners worldwide.</p>
+    </div>
+</div>
+
+</body>
+</html>

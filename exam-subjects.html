@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Subjects</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Poppins, sans-serif;
+        background: linear-gradient(135deg, #3B1665, #6A2CA0);
+        color: white;
+        min-height: 100vh;
+        padding: 40px;
+        overflow-x: hidden;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+
+    .subject-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .subject-btn {
+        background: rgba(255,255,255,0.18);
+        padding: 18px;
+        text-align: center;
+        border-radius: 12px;
+        font-size: 18px;
+        cursor: pointer;
+        border: 1px solid rgba(255,255,255,0.25);
+        transition: 0.3s ease;
+    }
+
+    .subject-btn:hover {
+        background: rgba(255,255,255,0.30);
+        transform: translateY(-6px) scale(1.05);
+    }
+</style>
+
+<script>
+function openSubject(subjectName) {
+    window.location.href = "exam-start.html?subject=" + encodeURIComponent(subjectName);
+}
+</script>
+
+</head>
+<body>
+
+<h1>Select Subject</h1>
+
+<div class="subject-list">
+
+    <div class="subject-btn" onclick="openSubject('Geography')">Geography</div>
+    <div class="subject-btn" onclick="openSubject('Economics')">Economics</div>
+    <div class="subject-btn" onclick="openSubject('History of India')">History of India</div>
+    <div class="subject-btn" onclick="openSubject('Polity and governance')">Polity and governance</div>
+    <div class="subject-btn" onclick="openSubject('Pollution')">Pollution</div>
+    <div class="subject-btn" onclick="openSubject('Science')">Science</div>
+    <div class="subject-btn" onclick="openSubject('Science & Technology')">Science & Technology</div>
+    <div class="subject-btn" onclick="openSubject('Current Affairs')">Current Events</div>
+    <div class="subject-btn" onclick="openSubject('Agriculture')">Agriculture</div>
+    <div class="subject-btn" onclick="openSubject('Animal Husbandry')">Animal Husbandry</div>
+    <div class="subject-btn" onclick="openSubject('Ethics')">Ethics</div>
+    <div class="subject-btn" onclick="openSubject('Indian Society')">Indian Society</div>
+    <div class="subject-btn" onclick="openSubject('Integrity')">Integrity</div>
+    <div class="subject-btn" onclick="openSubject('Law')">Law</div>
+    <div class="subject-btn" onclick="openSubject('Mathematics')">Mathematics</div>
+    <div class="subject-btn" onclick="openSubject('Philosophy')">Philosophy</div>
+    <div class="subject-btn" onclick="openSubject('Public Administration')">Public Administration</div>
+    <div class="subject-btn" onclick="openSubject('Sociology')">Sociology</div>
+
+</div>
+
+</body>
+</html>

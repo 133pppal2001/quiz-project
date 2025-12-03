@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Upload Question</h2>
+
+<form action="upload.php" method="POST">
+    Subject: <input type="text" name="subject" required><br><br>
+    Question: <textarea name="question" required></textarea><br><br>
+
+    A: <input type="text" name="option_a" required><br><br>
+    B: <input type="text" name="option_b" required><br><br>
+    C: <input type="text" name="option_c" required><br><br>
+    D: <input type="text" name="option_d" required><br><br>
+
+    Correct Answer (A/B/C/D):  
+    <input type="text" name="answer" maxlength="1" required><br><br>
+
+    <button type="submit">Upload</button>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Take a Tour | Quizzie.com</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-image: url("bg_exam.png");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        color: white;
+        overflow-x: hidden;
+    }
+
+    /* ===== NAVBAR (same styling as your main site) ===== */
+    .navbar {
+        width: 100%;
+        background: rgba(0,0,0,0.50);
+        padding: 12px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        backdrop-filter: blur(8px);
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    #logo {
+        height: 58px;
+        animation: glowLogo 4s infinite ease-in-out;
+    }
+
+    @keyframes glowLogo {
+        0%,100% { filter: drop-shadow(0 0 0px #8b5cf6); }
+        50%     { filter: drop-shadow(0 0 10px #a855f7); }
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 20px;
+    }
+
+    .nav-links a {
+        color: #e4d7ff;
+        text-decoration: none;
+        font-size: 16px;
+        padding: 8px 10px;
+        transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+        color: #fff;
+        text-shadow: 0 0 12px #c084fc;
+    }
+
+    .nav-buttons button {
+        padding: 7px 18px;
+        border: 2px solid #a855f7;
+        background: rgba(255,255,255,0.15);
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.25s;
+    }
+
+    .nav-buttons button:hover {
+        background: #9d4edd;
+    }
+
+    /* ===== HEADER SECTION ===== */
+    .header {
+        text-align: center;
+        margin-top: 70px;
+        animation: fadeDown 1.2s ease;
+    }
+
+    @keyframes fadeDown {
+        from { opacity: 0; transform: translateY(-25px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .header h1 {
+        font-size: 48px;
+        font-weight: 800;
+        margin-bottom: 10px;
+        text-shadow: 0 0 12px rgba(145,77,255,0.7);
+    }
+
+    .header p {
+        font-size: 18px;
+        opacity: 0.85;
+    }
+
+    .title-underline {
+        width: 140px;
+        height: 4px;
+        background: linear-gradient(90deg, #9333ea, #c084fc);
+        margin: 15px auto;
+        border-radius: 6px;
+        animation: glowBar 2s infinite alternate;
+    }
+
+    @keyframes glowBar {
+        from { box-shadow: 0 0 6px #9333ea; }
+        to   { box-shadow: 0 0 18px #c084fc; }
+    }
+
+    /* ===== GRID ===== */
+    .tour-container {
+        max-width: 1150px;
+        margin: 50px auto;
+        padding: 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 28px;
+        animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== CARD DESIGN ===== */
+    .tour-card {
+        background: rgba(255,255,255,0.10);
+        padding: 28px;
+        border-radius: 16px;
+        border: 1px solid rgba(255,255,255,0.18);
+        backdrop-filter: blur(8px);
+        text-align: center;
+        cursor: pointer;
+        position: relative;
+        overflow: hidden;
+        transition: 0.35s;
+        box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+    }
+
+    .tour-card:hover {
+        transform: translateY(-10px) scale(1.03);
+        box-shadow: 0 0 22px rgba(158,80,255,0.75);
+        background: rgba(255,255,255,0.18);
+    }
+
+    /* Ripple click animation */
+    .tour-card:active::after {
+        content: "";
+        position: absolute;
+        width: 180px;
+        height: 180px;
+        background: rgba(255,255,255,0.3);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        left: var(--x);
+        top: var(--y);
+        animation: ripple 0.5s ease-out;
+    }
+
+    @keyframes ripple {
+        from { opacity: 0.5; transform: scale(0.2) }
+        to   { opacity: 0;   transform: scale(2.5) }
+    }
+
+    .tour-card h3 {
+        font-size: 21px;
+        margin-top: 12px;
+        margin-bottom: 8px;
+    }
+
+    .icon {
+        font-size: 36px;
+        margin-bottom: 12px;
+        animation: floatIcon 3s infinite ease-in-out;
+    }
+
+    @keyframes floatIcon {
+        0%,100% { transform: translateY(0); }
+        50%     { transform: translateY(-6px); }
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <img src="quizze_logo.png" id="logo">
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="take-a-tour.html">Take a Tour</a>
+        <a href="#">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="#">Contact us</a>
+    </div>
+
+    <div class="nav-buttons">
+        <button onclick="window.location.href='login.html'">Login</button>
+        <button onclick="window.location.href='signup.html'">Signup</button>
+    </div>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+    <h1>Take a Tour</h1>
+    <div class="title-underline"></div>
+    <p>Explore everything Quizzie offers — beautifully explained</p>
+</div>
+
+<!-- CARD GRID -->
+<div class="tour-container">
+
+    <div class="tour-card"><div class="icon">📘</div><h3>How ClassMarker Works</h3></div>
+    <div class="tour-card"><div class="icon">📝</div><h3>Creating Exams</h3></div>
+    <div class="tour-card"><div class="icon">🎯</div><h3>Giving Exams</h3></div>
+    <div class="tour-card"><div class="icon">🧑‍🏫</div><h3>Taking Exams</h3></div>
+    <div class="tour-card"><div class="icon">📊</div><h3>Exam Results</h3></div>
+    <div class="tour-card"><div class="icon">📄</div><h3>Creating Surveys</h3></div>
+    <div class="tour-card"><div class="icon">🎓</div><h3>Certificates</h3></div>
+    <div class="tour-card"><div class="icon">🛡️</div><h3>Quizzie Monitor</h3></div>
+    <div class="tour-card"><div class="icon">💻</div><h3>Quizzie API</h3></div>
+    <div class="tour-card"><div class="icon">✨</div><h3>Features</h3></div>
+    <div class="tour-card"><div class="icon">🤝</div><h3>Our Customers</h3></div>
+    <div class="tour-card"><div class="icon">🚀</div><h3>Try Our Demo Test</h3></div>
+
+</div>
+
+<!-- Card Ripple JS -->
+<script>
+document.querySelectorAll('.tour-card').forEach(card => {
+    card.addEventListener('click', function(e) {
+        let rect = card.getBoundingClientRect();
+        card.style.setProperty('--x', e.clientX - rect.left + "px");
+        card.style.setProperty('--y', e.clientY - rect.top + "px");
+    });
+});
+</script>
+
+</body>
+</html>
